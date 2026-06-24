@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/tinystack.dir/main.cpp.o CMakeFiles/tinystack.dir/tun.cpp.o CMakeFiles/tinystack.dir/icmp.cpp.o CMakeFiles/tinystack.dir/tcp.cpp.o CMakeFiles/tinystack.dir/tcp_client.cpp.o -o tinystack
