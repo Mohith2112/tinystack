@@ -1,5 +1,7 @@
 # Tinystack
 
+[![Demo](https://asciinema.org/a/AfidtQWsDJLPtf2H.svg)](https://asciinema.org/a/AfidtQWsDJLPtf2H)
+
 A userspace TCP/IP stack written from scratch in C++, running on macOS.
 
 No OS networking APIs. No sockets. No libraries. Just raw bytes.
